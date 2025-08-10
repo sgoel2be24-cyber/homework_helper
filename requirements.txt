@@ -1,4 +1,9 @@
 fastapi
 uvicorn
-pymupdf
+pymupdf           # fitz for text extraction
+pdfplumber        # optional alternative for robust text extraction
+pdf2image         # convert pdf pages to images for OCR
+pillow            # imaging dependency
+pytesseract       # OCR binding
+requests          # for AI API calls (OpenRouter)
 python-multipart
